@@ -135,10 +135,4 @@ Successfully completed Netflix Data Cleaning and Exploratory Data Analysis using
 
 ---
 
-### **PROJECT DETAILS**
-* **Internship:** Oasis Infobyte
-* **Task:** Task 3 – Data Cleaning
-* **Domain:** Data Analytics
-* **Status:** Completed
 
----
