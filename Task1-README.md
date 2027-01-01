@@ -1,13 +1,7 @@
-# **OASIS INFOBYTE – DATA ANALYTICS INTERNSHIP**
 
-Welcome to my Oasis Infobyte Data Analytics Internship Projects repository!
+# **📂PROJECTS**
 
-This repository showcases my practical projects completed during the Oasis Infobyte Internship Program, focusing on data analysis, data cleaning, visualization, and business insights.
-
----
-## **📂PROJECTS**
-
- ### **🔹TASK 1: RETAIL SALES EXPLORATORY DATA ANALYSIS (EDA)**
+ ## **🔹TASK 1: RETAIL SALES EXPLORATORY DATA ANALYSIS (EDA)**
 **🎯 OBJECTIVE**
 
 Analyze retail sales data to identify sales trends, customer purchasing behaviour, and product performance.
